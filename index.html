@@ -1,35 +1,14 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Deteksi Aktivitas Pengguna</title>
+  <meta charset="utf-8">
+  <title>Ridho Reynaldo — pindah ke ridhoreynaldo.com</title>
+  <link rel="canonical" href="https://ridhoreynaldo.com/">
+  <meta name="robots" content="noindex, follow">
+  <meta http-equiv="refresh" content="0; url=https://ridhoreynaldo.com/">
+  <script>location.replace("https://ridhoreynaldo.com/" + location.search + location.hash);</script>
 </head>
 <body>
-  <h1>Contoh Deteksi Klik Kanan, Pindah Tab, dan Pindah Halaman</h1>
-  <p>Buka console (F12) untuk melihat log.</p>
-
-  <script>
-    // Deteksi klik kanan
-    document.addEventListener("contextmenu", function (event) {
-      event.preventDefault(); // Blok klik kanan
-      alert("Klik kanan dinonaktifkan!");
-    });
-
-    // Deteksi pengguna pindah tab, minimize, atau kembali ke tab
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) {
-        console.log("Pengguna berpindah tab atau minimize.");
-        alert("Kamu meninggalkan halaman!");
-      } else {
-        console.log("Pengguna kembali ke halaman.");
-      }
-    });
-
-    // Deteksi ketika pengguna ingin reload, tutup tab, atau keluar halaman
-    window.addEventListener("beforeunload", function (event) {
-      event.preventDefault(); // Untuk beberapa browser
-      event.returnValue = ''; // Untuk kompatibilitas lama
-    });
-  </script>
+  <p>Situs ini sudah pindah ke <a href="https://ridhoreynaldo.com/">ridhoreynaldo.com</a>.</p>
 </body>
 </html>
